@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    display: flex;
+}
+header,footer,.menu,.ad1,.col-2,.col-3{
+    border: 10px solid black;
+}
+header,footer{
+    height: 20vh;
+}
+header{
+    background-color: aqua;
+}
+footer{
+    background-color: red;
+}
+.menu,.col-2{
+    background-color: teal;
+}
+.col-3,.ad1{
+    background-color: beige;
+}
+.col-2{
+    flex-grow: 3;
+}
+.col-3{
+    flex-grow: 1;
+}
+.col-1{
+    flex-grow: 1;
+}
+.col-2,.col-3{
+    height: 60vh;
+}
+.menu,.ad1{
+    height: 30vh;
+}
+header,.menu,.ad1,.col-2,.col-3,footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+@media screen and (max-width:500px) {
+    main{
+        flex-direction: column;
+    }
+}
